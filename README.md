@@ -94,19 +94,19 @@ Através da aba **Latest Data**, foi possível validar:
 
 ### 📊 Gráficos de Monitoramento
 
-![ICMP Monitoring](./images/icmp-monitoring.png)
+![Dashboard](./Imagens/dashboard.png)
 
 ### ⚙️ Configuração do Item
 
-![Item Config](./images/item-config.png)
+![Ping](./Imagens/icmp-ping.png)
 
 ### 🖥️ Hosts Monitorados
 
-![Hosts](./images/hosts.png)
+![Latest](./Imagens/latest-data.png)
 
 ### 📡 Coleta de Dados
 
-![Latest Data](./images/latest-data.png)
+![Config](./Imagens/ping-enable.png)
 
 ---
 
